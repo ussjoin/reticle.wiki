@@ -8,7 +8,7 @@ The F-BOMBs are running SSH, login pi, password raspberry, from the start. They 
 
 The restore image for the SD card is in the Releases section: https://github.com/ussjoin/reticle/releases . You can burn it to the SD card with the standard dd if=theimage.img of=/dev/path/to/the/sd/card dance.
 
-If you set up a wireless AP with SSID private, password 12345abcde (and with Internet access, since it uses Tor), the F-BOMB will connect to it. Due to a weird way the Debian image deals with incoming requests (which in this case acts like a really useful firewall, but I can't claim credit), you need to connect to the F-BOMB via SSH within about 60 seconds of the F-BOMB's connecting to the network, or you won't get an ARP response. You can also (once you get the MAC from your access point) just set up a static ARP entry, which solves the problem generally.
+If you set up a wireless AP with SSID Private, password 12345abcde (and with Internet access, since it uses Tor), the F-BOMB will connect to it. Due to a weird way the Debian image deals with incoming requests (which in this case acts like a really useful firewall, but I can't claim credit), you need to connect to the F-BOMB via SSH within about 60 seconds of the F-BOMB's connecting to the network, or you won't get an ARP response. You can also (once you get the MAC from your access point) just set up a static ARP entry, which solves the problem generally.
 
 Look through the code, especially the util folder (and the example missions inside); util will help you generate a CA and per-node certificates, and install missions and new versions of client.rb to the Reticle network.
 
